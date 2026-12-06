@@ -1,5 +1,5 @@
 # Stage 1: Build the application
-FROM maven:3.9-amazoncorretto-25 AS builder
+FROM maven:3.10.0-amazoncorretto-27 AS builder
 LABEL authors="hendisantika"
 
 # Copy the project files to the container
